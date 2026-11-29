@@ -2,28 +2,28 @@
 class Anycon < Formula
   desc "Run coding agents on your own machine and talk to them from anywhere"
   homepage "https://github.com/anycon-ai/anycon"
-  version "0.4.2"
+  version "0.4.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.2/anycon-aarch64-apple-darwin.tar.gz"
-      sha256 "850ac0e691cf1d99879437c526962b3b3bc9452b37f2fd59e594d8d7992536ba"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-aarch64-apple-darwin.tar.gz"
+      sha256 "2488c92977a32e461426b39ce9a56195f0359f9a40fd04f47242fc6fccb44930"
     end
     on_intel do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.2/anycon-x86_64-apple-darwin.tar.gz"
-      sha256 "633b7dcc5e6deecd6380e04e8a1cd70e17f8adf49d08fe6944a75944f320adff"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-x86_64-apple-darwin.tar.gz"
+      sha256 "2503350511b233fb492e377161b46b40b0bc2e021ae08773e093dfc9e777eee4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.2/anycon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1678ada64adf8938fc36089957be99234af3389b91606d3a11e9b3316d57b27a"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "abef0ded70de2927626544c5d9fcd079d7324ff093172607ce77f186fa00078f"
     end
     on_intel do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.2/anycon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f5d5840bde0775435d7bfe5738410a1bf7e29e6d77feb3f3f4b0ca2b2d74f981"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d1a450b4570db7c4d1f05eed53d589355723dd545b3b1ca7126d3fdb9c9425b4"
     end
   end
 
@@ -36,7 +36,7 @@ class Anycon < Formula
   def caveats
     <<~EOS
       anycon is both the daemon and the CLI. On the machine that runs your agents:
-        anycon init --hub https://hub.example.com --workspace ~/anycon
+        anycon init --hub https://hub.anycon.ai --workspace ~/anycon
         anycon service install
       After `brew upgrade anycon`, run `anycon service restart`.
     EOS
