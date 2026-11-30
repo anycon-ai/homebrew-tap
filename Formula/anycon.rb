@@ -2,28 +2,28 @@
 class Anycon < Formula
   desc "Run coding agents on your own machine and talk to them from anywhere"
   homepage "https://github.com/anycon-ai/anycon"
-  version "0.4.3"
+  version "0.4.4"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-aarch64-apple-darwin.tar.gz"
-      sha256 "2488c92977a32e461426b39ce9a56195f0359f9a40fd04f47242fc6fccb44930"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.4/anycon-aarch64-apple-darwin.tar.gz"
+      sha256 "5b131e8a2fdd3c37aae76d6ff6daa604f21cc9c59716a88e98efb107af6d419e"
     end
     on_intel do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-x86_64-apple-darwin.tar.gz"
-      sha256 "2503350511b233fb492e377161b46b40b0bc2e021ae08773e093dfc9e777eee4"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.4/anycon-x86_64-apple-darwin.tar.gz"
+      sha256 "5d08ec58397649f42547e5f149f929e63bd00be2617773f371a645f2d552b7e4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "abef0ded70de2927626544c5d9fcd079d7324ff093172607ce77f186fa00078f"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.4/anycon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0a7d3752611fd75dac211e92fb09eedd42d2ef655f970d4880fc3a5356938884"
     end
     on_intel do
-      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.3/anycon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d1a450b4570db7c4d1f05eed53d589355723dd545b3b1ca7126d3fdb9c9425b4"
+      url "https://github.com/anycon-ai/anycon/releases/download/v0.4.4/anycon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0a02220121c1fdf26bf8202f366b9fc4dfde8e949a4e4bb50e344fc7ae089827"
     end
   end
 
